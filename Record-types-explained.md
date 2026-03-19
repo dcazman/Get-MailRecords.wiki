@@ -1,5 +1,6 @@
 <html>
 <body>
+<!--StartFragment--><html><head></head><body><h1>Record Types Explained</h1>
 <p><code>Get-MailRecords</code> queries six DNS record types relevant to email delivery and domain health. Here's what each one means and why it matters.</p>
 <hr>
 <h2>A Record</h2>
