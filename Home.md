@@ -12,6 +12,10 @@
 <li>✅ Auto-discovers DKIM selectors when you don't know them</li>
 <li>✅ Query TXT, CNAME, or both record types</li>
 </ul>
+<h2>Try It Online</h2>
+<p>Don't want to install anything? Use the web interface:</p>
+<p><strong><a href="https://gmr.thecasmas.com/">gmr.thecasmas.com</a></strong></p>
+<hr>
 <h2>Quick Start</h2>
 <pre><code class="language-powershell"># Install from PowerShell Gallery
 Install-Module -Name Get-MailRecords
@@ -57,6 +61,14 @@ Troubleshooting mail delivery issues usually means juggling multiple tools and m
 - ✅ Export results to **CSV or JSON**
 - ✅ Auto-discovers DKIM selectors when you don't know them
 - ✅ Query TXT, CNAME, or both record types
+
+## Try It Online
+
+Don't want to install anything? Use the web interface:
+
+**[[gmr.thecasmas.com](https://gmr.thecasmas.com/)](https://gmr.thecasmas.com)**
+
+---
 
 ## Quick Start
 
