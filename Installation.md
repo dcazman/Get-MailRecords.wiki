@@ -1,3 +1,5 @@
+# Installation
+
 ## Requirements
 
 - **PowerShell 5.1** or later (Windows PowerShell or PowerShell 7+)
