@@ -1,5 +1,6 @@
 <html>
 <body>
+<!--StartFragment--><html><head></head><body><h1>Parameters Reference</h1>
 <p>All parameters and their aliases for <code>Get-MailRecords</code> / <code>GMR</code>.</p>
 <hr>
 <h2>Quick Reference</h2>
