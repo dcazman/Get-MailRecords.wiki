@@ -62,14 +62,6 @@ Troubleshooting mail delivery issues usually means juggling multiple tools and m
 - ✅ Auto-discovers DKIM selectors when you don't know them
 - ✅ Query TXT, CNAME, or both record types
 
-## Try It Online
-
-Don't want to install anything? Use the web interface:
-
-**[[gmr.thecasmas.com](https://gmr.thecasmas.com/)](https://gmr.thecasmas.com)**
-
----
-
 ## Quick Start
 
 ```powershell
