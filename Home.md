@@ -26,15 +26,6 @@ Get-MailRecords -Domain example.com
 # Short alias works too
 GMR -d example.com
 </code></pre>
-<h2>Pages</h2>
-<ul>
-<li><a href="https://claude.ai/chat/Installation">Installation</a></li>
-<li><a href="https://claude.ai/chat/Usage-Examples">Usage &amp; Examples</a></li>
-<li><a href="https://claude.ai/chat/Parameters-Reference">Parameters Reference</a></li>
-<li><a href="https://claude.ai/chat/Record-Types-Explained">Record Types Explained</a></li>
-<li><a href="https://claude.ai/chat/Export-Bulk-Usage">Export &amp; Bulk Usage</a></li>
-<li><a href="https://claude.ai/chat/Troubleshooting-FAQ">Troubleshooting &amp; FAQ</a></li>
-</ul>
 <h2>Requirements</h2>
 
 Requirement | Details
@@ -42,6 +33,54 @@ Requirement | Details
 PowerShell | 5.1 or later
 Windows | Resolve-DnsName (built-in)
 Linux / macOS | dig (install bind-utils or dnsutils)
+
+
+<h2>Source</h2>
+<p><a href="https://github.com/dcazman/Get-MailRecords">github.com/dcazman/Get-MailRecords</a></p></body></html><!--EndFragment-->
+</body>
+</html># Get-MailRecords
+
+A PowerShell module for performing comprehensive DNS mail record lookups. Query **A, MX, NS, SPF, DMARC, and DKIM** records for any domain, email address, or URL — from a single command.
+
+## Why Use It?
+
+Troubleshooting mail delivery issues usually means juggling multiple tools and manual DNS queries. Get-MailRecords consolidates everything into one command with consistent, structured output you can export and script against.
+
+- ✅ Single command for all mail-related DNS records
+- ✅ Works on **Windows, Linux, and macOS**
+- ✅ Supports pipeline input for **bulk domain checks**
+- ✅ Export results to **CSV or JSON**
+- ✅ Auto-discovers DKIM selectors when you don't know them
+- ✅ Query TXT, CNAME, or both record types
+
+## Try It Online
+
+Don't want to install anything? Use the web interface:
+
+**[[gmr.thecasmas.com](https://gmr.thecasmas.com/)](https://gmr.thecasmas.com/)**
+
+---
+
+## Quick Start
+
+```powershell
+# Install from PowerShell Gallery
+Install-Module -Name Get-MailRecords
+
+# Look up mail records for a domain
+Get-MailRecords -Domain example.com
+
+# Short alias works too
+GMR -d example.com
+```
+
+## Requirements
+
+| Requirement | Details |
+|-------------|---------|
+| PowerShell | 5.1 or later |
+| Windows | Resolve-DnsName (built-in) |
+| Linux / macOS | `dig` (install bind-utils or dnsutils) |
 
 ## Source
 
