@@ -42,22 +42,6 @@ Requirement | Details
 PowerShell | 5.1 or later
 Windows | Resolve-DnsName (built-in)
 Linux / macOS | dig (install bind-utils or dnsutils)
-## Pages
-
-- [[Installation](https://claude.ai/chat/Installation)](Installation)
-- [[Usage & Examples](https://claude.ai/chat/Usage-Examples)](Usage-Examples)
-- [[Parameters Reference](https://claude.ai/chat/Parameters-Reference)](Parameters-Reference)
-- [[Record Types Explained](https://claude.ai/chat/Record-Types-Explained)](Record-Types-Explained)
-- [[Export & Bulk Usage](https://claude.ai/chat/Export-Bulk-Usage)](Export-Bulk-Usage)
-- [[Troubleshooting & FAQ](https://claude.ai/chat/Troubleshooting-FAQ)](Troubleshooting-FAQ)
-
-## Requirements
-
-| Requirement | Details |
-|---|---|
-| PowerShell | 5.1 or later |
-| Windows | `Resolve-DnsName` (built-in) |
-| Linux / macOS | `dig` (install `bind-utils` or `dnsutils`) |
 
 ## Source
 
